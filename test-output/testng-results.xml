@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-02T19:48:12 IST" name="Suite" finished-at="2025-08-02T19:48:12 IST" duration-ms="91">
+    <groups>
+    </groups>
+    <test started-at="2025-08-02T19:48:12 IST" name="Test" finished-at="2025-08-02T19:48:12 IST" duration-ms="91">
+      <class name="com.basket.ShoppingCartCalculatorTest">
+        <test-method signature="testAppleSuccess()[pri:0, instance:com.basket.ShoppingCartCalculatorTest@78691363]" started-at="2025-08-02T19:48:12 IST" name="testAppleSuccess" finished-at="2025-08-02T19:48:12 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAppleSuccess -->
+        <test-method signature="testLimeSuccess()[pri:0, instance:com.basket.ShoppingCartCalculatorTest@78691363]" started-at="2025-08-02T19:48:12 IST" name="testLimeSuccess" finished-at="2025-08-02T19:48:12 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLimeSuccess -->
+        <test-method signature="testMelonFail()[pri:0, instance:com.basket.ShoppingCartCalculatorTest@78691363]" started-at="2025-08-02T19:48:12 IST" name="testMelonFail" finished-at="2025-08-02T19:48:12 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMelonFail -->
+        <test-method signature="testMelonSuccess()[pri:0, instance:com.basket.ShoppingCartCalculatorTest@78691363]" started-at="2025-08-02T19:48:12 IST" name="testMelonSuccess" finished-at="2025-08-02T19:48:12 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMelonSuccess -->
+        <test-method signature="testMixedFruitSuccess()[pri:0, instance:com.basket.ShoppingCartCalculatorTest@78691363]" started-at="2025-08-02T19:48:12 IST" name="testMixedFruitSuccess" finished-at="2025-08-02T19:48:12 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMixedFruitSuccess -->
+      </class> <!-- com.basket.ShoppingCartCalculatorTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
